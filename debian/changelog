@@ -1,3 +1,11 @@
+hifiberry-shairport (1:5.6.3.2) stable; urgency=medium
+
+  * shairport.service no longer starts for root. It is enabled for every user, so with a
+    user session or lingering for root a second copy ran under the
+    same name (#12).
+
+ -- HiFiBerry <support@hifiberry.com>  Fri, 01 Jan 2027 11:51:24 +0100
+
 hifiberry-shairport (1:5.6.3.1) stable; urgency=medium
 
   * Update shairport-sync to 5.6.3 (was 5.6.2). nqptp stays at 1.2.9.
